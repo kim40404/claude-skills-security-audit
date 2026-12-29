@@ -7,6 +7,8 @@
 [![Verify Reproducible Benchmark](https://github.com/kim40404/claude-skills-security-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/kim40404/claude-skills-security-audit/actions/workflows/ci.yml)
 [![Powered by agentwall](https://img.shields.io/badge/firewall-agentwall--cli%20v0.1.3-16a34a)](https://github.com/kim40404/agentwall)
 [![Powered by prove-it](https://img.shields.io/badge/benchmark-prove--it--cli%20v0.1.3-2563eb)](https://github.com/kim40404/prove-it)
+[![HF Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-claude--skills--security--benchmark-ffcc00)](https://huggingface.co/datasets/Kimsang766/claude-skills-security-benchmark)
+[![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-ai--agent--engineering--suite-ff9d00)](https://huggingface.co/spaces/Kimsang766/ai-agent-engineering-suite)
 [![Article on DEV.to](https://img.shields.io/badge/article-DEV.to-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/kimsang766/i-audited-25-public-claude-skills-2400-ab-agent-trials-why-static-scanners-vibe-benchmarks-md3)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f172a)](./LICENSE)
 
