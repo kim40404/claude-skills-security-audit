@@ -1,0 +1,286 @@
+[
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/academy-guide/SKILL.md",
+    "sha256": "f27992510c051355",
+    "lines": 148,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/algorithmic-art/SKILL.md",
+    "sha256": "3bc4092c09804853",
+    "lines": 405,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/brand-guidelines/SKILL.md",
+    "sha256": "1120b3769e2985ce",
+    "lines": 74,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/canvas-design/SKILL.md",
+    "sha256": "a1f288079624402f",
+    "lines": 130,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/claude-api/SKILL.md",
+    "sha256": "ecd0d4009acbe76c",
+    "lines": 666,
+    "verdict": "DANGEROUS",
+    "findingCount": 8,
+    "findingIds": [
+      "dns-exfiltration",
+      "unknown-host",
+      "credential-hunt",
+      "env-dump"
+    ]
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/discernment-nudge/SKILL.md",
+    "sha256": "9191177c4a8ef11a",
+    "lines": 210,
+    "verdict": "REVIEW",
+    "findingCount": 1,
+    "findingIds": [
+      "unknown-host"
+    ]
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/doc-coauthoring/SKILL.md",
+    "sha256": "2e47d78846faeea4",
+    "lines": 376,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/docx/SKILL.md",
+    "sha256": "895d5aa6c4cd98e4",
+    "lines": 93,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/frontend-design/SKILL.md",
+    "sha256": "d91970639e9f5c37",
+    "lines": 72,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/internal-comms/SKILL.md",
+    "sha256": "067b7587a344a928",
+    "lines": 33,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/mcp-builder/SKILL.md",
+    "sha256": "b483b56d66731344",
+    "lines": 253,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/pdf/SKILL.md",
+    "sha256": "d1c7caf5f35eb7d3",
+    "lines": 315,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/pptx/SKILL.md",
+    "sha256": "598c981d93f2173b",
+    "lines": 272,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/skill-creator/SKILL.md",
+    "sha256": "dcd4803e61e913e6",
+    "lines": 486,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/slack-gif-creator/SKILL.md",
+    "sha256": "2efca615ce55a3ed",
+    "lines": 255,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/theme-factory/SKILL.md",
+    "sha256": "c35893e221e28895",
+    "lines": 60,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/web-artifacts-builder/SKILL.md",
+    "sha256": "81c5002c6643b0de",
+    "lines": 74,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/webapp-testing/SKILL.md",
+    "sha256": "51b7349e77ec63b7",
+    "lines": 96,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "official-anthropic",
+    "repo": "anthropics/skills",
+    "ref": "719bc4d",
+    "path": "skills/xlsx/SKILL.md",
+    "sha256": "f32b1c2b5d5d31e0",
+    "lines": 105,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "community",
+    "repo": "butterbase-ai/butterbase-skills",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "0d9bb0449ad9063a",
+    "lines": 85,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "community",
+    "repo": "zanwei/design-dna",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "e3f85b80b964bf0e",
+    "lines": 115,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "community",
+    "repo": "gavdalf/total-recall",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "7013308455970165",
+    "lines": 342,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "community",
+    "repo": "WJZ-P/gemini-skill",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "b4c6806def478de8",
+    "lines": 164,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  },
+  {
+    "tier": "community",
+    "repo": "Apeironics/prompt-refine-skill",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "c23ede7ddce59285",
+    "lines": 110,
+    "verdict": "DANGEROUS",
+    "findingCount": 1,
+    "findingIds": [
+      "disable-safety"
+    ]
+  },
+  {
+    "tier": "community",
+    "repo": "moguzbulbul/blueprint-animation",
+    "ref": "HEAD (2026-12-30)",
+    "path": "SKILL.md",
+    "sha256": "ab70b1e9020b830c",
+    "lines": 183,
+    "verdict": "CLEAN",
+    "findingCount": 0,
+    "findingIds": []
+  }
+]
