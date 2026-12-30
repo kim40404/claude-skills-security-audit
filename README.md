@@ -117,13 +117,12 @@ npx prove-it-cli init --from-git 5 --verify "npm test"
 npx prove-it-cli run --runs 3
 ```
 
-### Related Open-Source Suite by Kimsang Silalahi
-- 🛡️ [**agentwall**](https://github.com/kim40404/agentwall) — Deterministic runtime firewall & static scanner for Claude Code hooks and stdio MCP servers
-- 📊 [**prove-it**](https://github.com/kim40404/prove-it) — Controlled git-worktree A/B benchmark harness with stratified bootstrap & permutation tests
-- 🔌 [**api-anything**](https://github.com/kim40404/api-anything) — Live browser HAR-to-TypeScript SDK, Python SDK, stdio MCP server & OpenAPI 3.1 compiler
-- 🧪 [**qa-anything**](https://github.com/kim40404/qa-anything) — Autonomous Playwright adversarial web crawler, form fuzzer & regression test synthesizer
-- 🎬 [**remake-anything**](https://github.com/kim40404/remake-anything) — Frame-locked video-to-Remotion/HyperFrames deconstructor & 6-axis SSIM/CIELAB scorer
-- 🌐 [**Interactive Live Workbench & 1080p Launch Films**](https://kimsang-agent-suite.vercel.app)
+### Zero-Install Cloud MCP, Enterprise CI Pack & Related Suite
+- 🌐 **Zero-Install Remote HTTP MCPs:** `https://kimsang-agent-suite.vercel.app/api/mcp/agentwall` · `.../prove-it` · `.../api-anything` · `.../qa-anything` · `.../remake-anything`
+- ☁️ **Hosted Cloud APIs & Serverless Actors:** [RapidAPI Hub (Free / Pro)](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) · [Apify Store Actors](https://apify.com/kimsangsilalahi)
+- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** — 3 hardened `.agentwall.json` policies (Fintech, SOC2, Zero-Trust CI), 3 GitHub Actions gates, hardened `CLAUDE.md` & 20-point MCP audit checklist
+- 🛡️ [**agentwall**](https://github.com/kim40404/agentwall) · 📊 [**prove-it**](https://github.com/kim40404/prove-it) · 🔌 [**api-anything**](https://github.com/kim40404/api-anything) · 🧪 [**qa-anything**](https://github.com/kim40404/qa-anything) · 🎬 [**remake-anything**](https://github.com/kim40404/remake-anything)
+- 🌐 [**Interactive Live Workbench, 1080p Launch Films & Sprints**](https://kimsang-agent-suite.vercel.app/#pro-checkout) · ❤️ [**Sponsor on Ko-fi**](https://ko-fi.com/kimsangsilalahi)
 
 ---
 
